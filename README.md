@@ -157,6 +157,7 @@ uv run pytest tests/ -v
 
 # See also
 
+- [classgraphic](https://github.com/dionresearch/classgraphic) – like reggraphic but for clasification
 - [stemgraphic](https://github.com/dionresearch/stemgraphic) – visualization of data and text
 - [Hotelling](https://github.com/dionresearch/hotelling) – Hotelling T2 tests and anomaly detection
 
