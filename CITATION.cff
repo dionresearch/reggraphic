@@ -1,0 +1,9 @@
+cff-version: 1.1.0
+message: If you use this software, please cite it as below.
+authors:
+  - family-names: Dion
+    given-names: Francois
+title: RegGraphic
+abstract: "RefGraphic implements interactive regression diagnostic and monitoring plots and tables"
+version: 0.9.0
+date-released: 2026-12-31

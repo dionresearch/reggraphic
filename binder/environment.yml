@@ -1,0 +1,12 @@
+name: reggraphic
+channels:
+  - default
+dependencies:
+  - python==3.12
+  - pip
+  - numpy
+  - pandas
+  - plotly>=5
+  - scikit-learn
+  - pip:
+    - git+https://github.com/dionresearch/reggraphic

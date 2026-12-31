@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reggraphic"
+description = "Interactive Regression diagnostic plots and tables."
+authors = [{ name = "Francois Dion", email = "fdion@dionresearch.com" }]
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "plotly",
+]
+dynamic = [
+  "readme",
+  "version",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+]
+keywords = [
+    "reggraphic",
+    "regression",
+    "diagnostic",
+    "visualization",
+    "ml",
+    "machine learning",
+    "plotly",
+    "interactive",
+]
+
+[project.urls]
+Homepage = "https://github.com/dionresearch/reggraphic"
+Repository = "https://github.com/dionresearch/reggraphic"
+Documentation = "https://dionresearch.github.io/reggraphic/"
+
+[tool.setuptools.packages.find]
+include = ["reggraphic*"]
+
+[tool.setuptools.dynamic]
+readme = { file = ["README.md"], content-type = "text/markdown" }
+version = { attr = "reggraphic.__version__" }
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=3.5",
+    "pytest-cov",
+]
+notebooks = [
+    "ipykernel>=6.29.5",
+]
+
+[tool.uv]
+# `uv sync` installs the project plus the dev group below.
+default-groups = ["dev"]
+
+[dependency-groups]
+dev = [
+    "pytest>=3.5",
+    "pytest-cov",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
