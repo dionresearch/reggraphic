@@ -40,6 +40,7 @@ keywords = [
 Homepage = "https://github.com/dionresearch/reggraphic"
 Repository = "https://github.com/dionresearch/reggraphic"
 Documentation = "https://dionresearch.github.io/reggraphic/"
+Changelog = "https://github.com/dionresearch/reggraphic/blob/main/HISTORY.md"
 
 [tool.setuptools.packages.find]
 include = ["reggraphic*"]

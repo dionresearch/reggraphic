@@ -8,7 +8,13 @@ Welcome to RegGraphic's documentation!
    :maxdepth: 2
    :caption: Contents:
 
-   modules
+   reggraphic
+
+Project files
+=============
+
+* `Release history (HISTORY.md) <https://github.com/dionresearch/reggraphic/blob/main/HISTORY.md>`_
+* `Credits (AUTHORS.md) <https://github.com/dionresearch/reggraphic/blob/main/AUTHORS.md>`_
 
 Indices and tables
 ===================

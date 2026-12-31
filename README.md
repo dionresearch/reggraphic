@@ -155,6 +155,11 @@ uv sync
 uv run pytest tests/ -v
 ```
 
+# Credits & history
+
+- [AUTHORS.md](AUTHORS.md) – development lead and credits
+- [HISTORY.md](HISTORY.md) – release history
+
 # See also
 
 - [classgraphic](https://github.com/dionresearch/classgraphic) – like reggraphic but for clasification
